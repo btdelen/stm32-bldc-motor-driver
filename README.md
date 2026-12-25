@@ -1,9 +1,5 @@
 # STM32G431 3-Phase BLDC Motor Driver (FOC)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![KiCad](https://img.shields.io/badge/EDA-KiCad-314CB0.svg)](https://www.kicad.org/)
-[![MCU](https://img.shields.io/badge/MCU-STM32G431C8-03234B.svg)](https://www.st.com/en/microcontrollers-microprocessors/stm32g431c8.html)
-
 A highly efficient Brushless DC (BLDC) motor driver with Field-Oriented Control (FOC) support. Designed to provide smooth and precise motor control for robotics and advanced automation applications.
 
 ![3D PCB Render](motor_driver.png)
