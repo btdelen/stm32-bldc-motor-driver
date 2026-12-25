@@ -1,0 +1,21 @@
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
+
+# KiCad temporary, lock, cache, and backup files
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.lck
+*.kicad_prl
+fp-info-cache
+_autosave-*
+
+# Local editor / history directories
+.history/
+.vscode/
+.idea/
+
+# Production backup archives
+production/backups/
